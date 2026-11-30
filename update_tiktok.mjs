@@ -211,6 +211,9 @@ for (const source of videos) {
 
   results.set(id, {
     ...previous,
+    ...source,
+    video_id: id,
+    url: previous.url || source.url,
     owner: source.owner,
     creator: source.creator,
     original_url: source.original_url,
@@ -237,7 +240,7 @@ async function scrape(batch) {
         postURLs: batch.map(v => v.url),
         scrapeRelatedVideos: false,
         shouldDownloadVideos: false,
-        shouldDownloadCovers: false,
+        shouldDownloadCovers: true,
         downloadSubtitlesOptions:
           'NEVER_DOWNLOAD_SUBTITLES'
       })
@@ -320,7 +323,77 @@ function isCriticalError(error) {
     .test(error.message);
 }
 
-function saveItem(item, source) {
+// Download and save video covers.
+
+async function saveCover(item, id, previous) {
+  const folder = test
+    ? 'covers_test/tiktok'
+    : 'covers/tiktok';
+
+  const candidates = [
+    item.videoMeta?.coverUrl,
+    item.videoMeta?.originalCoverUrl,
+    item.videoMeta?.cover,
+    item.coverUrl,
+    item.cover,
+    item.video?.cover
+  ];
+
+  for (const url of candidates) {
+    if (
+      typeof url !== 'string' ||
+      !url.startsWith('https://')
+    ) continue;
+
+    try {
+      const response = await fetch(url, {
+        signal: AbortSignal.timeout(20000)
+      });
+
+      const type = (
+        response.headers.get('content-type') || ''
+      ).split(';')[0];
+
+      const ext = {
+        'image/jpeg': 'jpg',
+        'image/png': 'png',
+        'image/webp': 'webp'
+      }[type];
+
+      if (!response.ok || !ext) continue;
+
+      const bytes = Buffer.from(
+        await response.arrayBuffer()
+      );
+
+      if (
+        !bytes.length ||
+        bytes.length > 10000000
+      ) continue;
+
+      fs.mkdirSync(folder, {
+        recursive: true
+      });
+
+      const path = `${folder}/${id}.${ext}`;
+
+      fs.writeFileSync(path, bytes);
+
+      return path;
+
+    } catch (error) {
+      console.warn(
+        `Cover ${id}: ${error.message}`
+      );
+    }
+  }
+
+  return previous?.cover_url || null;
+}
+
+// Save views, metadata and covers.
+
+async function saveItem(item, source) {
   if (item.errorCode || item.error) return false;
 
   const id = getId(item);
@@ -352,6 +425,12 @@ function saveItem(item, source) {
 
   const previous = results.get(id);
 
+  const cover_url = await saveCover(
+    item,
+    id,
+    previous
+  );
+
   results.set(id, {
     ...source,
     platform: 'TikTok',
@@ -361,7 +440,9 @@ function saveItem(item, source) {
     creator: previous?.creator ?? source.creator,
     original_url: originalUrl,
     source_url: originalUrl,
-    views
+    views,
+    cover_url,
+    views_updated_at: new Date().toISOString()
   });
 
   matchedIds.add(id);
@@ -400,7 +481,7 @@ for (
     for (const item of items) {
       const id = getId(item);
 
-      if (saveItem(item, byId.get(id))) {
+      if (await saveItem(item, byId.get(id))) {
         found.add(id);
       }
     }
@@ -465,7 +546,7 @@ for (const source of unresolved) {
     const item =
       exact || (ids.size === 1 ? valid[0] : null);
 
-    if (item && saveItem(item, source)) {
+    if (item && await saveItem(item, source)) {
       console.log(
         `Short URL matched: ${source.creator}`
       );
@@ -516,10 +597,10 @@ const outputFile = test
 const output = {
   updated_at: new Date().toISOString(),
   test_mode: test,
-partial:
-  failedBatches > 0 ||
-  stopCollection ||
-  matchedInputs.size < known.length + unresolved.length,
+  partial:
+    failedBatches > 0 ||
+    stopCollection ||
+    matchedInputs.size < known.length + unresolved.length,
   videos: [...results.values()]
 };
 
@@ -537,3 +618,9 @@ console.log(`Failed batches: ${failedBatches}`);
 console.log(`Partial: ${output.partial}`);
 console.log(`Mode: ${test ? 'TEST' : 'FULL'}`);
 console.log(`Saved to: ${outputFile}`);
+
+console.log(
+  `Covers available: ${
+    output.videos.filter(v => v.cover_url).length
+  }/${output.videos.length}`
+);
