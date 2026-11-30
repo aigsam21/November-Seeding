@@ -1,54 +1,49 @@
 
 const DATA = {
   "owner": [
-    ["신유",161,221],
-    ["유연식",180,214],
-    ["강미경",133,175]
+    ["강미경",156,202],
+    ["신유",180,249],
+    ["유연식",200,239]
   ],
   "country": [
-    ["멕시코",103,121],
-    ["미국",84,104],
-    ["폴란드",64,90],
-    ["캐나다",66,83],
-    ["스페인",52,76],
-    ["이탈리아",41,55],
-    ["영국",31,37],
-    ["독일",14,19],
-    ["프랑스",12,15],
-    ["네덜란드",7,10]
+    ["미국",85,107],
+    ["캐나다",71,89],
+    ["멕시코",102,119],
+    ["영국",46,57],
+    ["이탈리아",53,71],
+    ["폴란드",78,105],
+    ["스페인",57,82],
+    ["네덜란드",7,10],
+    ["독일",21,29],
+    ["프랑스",16,21]
   ],
   "product": [
-    ["Peel Shot Kojic Acid Turmeric Body Spray",241,291],
-    ["Peel Shot Black Rice Ampoule",212,290],
-    ["Cemenrete Calcium Multi Balm",11,14],
-    ["CACTOX 3-STEP NOSE MASK PACK",6,9],
-    ["Peel Shot TX (Tranexamic Acid) Body Spray",1,3],
+    ["Peel Shot Kojic Acid Turmeric Body Spray",246,298],
     ["CACTOX PORE RELIEF MULTI BALM",2,2],
-    ["TX Kojic Acid Turmeric Toner Pad",1,1]
-  ],
-  "cohort": [
-    ["11월 시딩",235,322],
-    ["10월 시딩",179,219],
-    ["9월 시딩",43,46],
-    ["기존 시딩",17,23]
+    ["CACTOX 3-STEP NOSE MASK PACK",6,9],
+    ["TX Kojic Acid Turmeric Toner Pad",1,1],
+    ["Peel Shot Black Rice Ampoule",265,357],
+    ["Cemenrete Calcium Multi Balm",14,19],
+    ["",1,1],
+    ["Peel Shot TX (Tranexamic Acid) Body Spray",1,3]
   ],
   "platform": [
-    ["TikTok",458,481],
-    ["Instagram",113,116],
+    ["Instagram",130,133],
+    ["TikTok",517,544],
     ["기타",13,13]
   ],
   "venn": {
-    "tiktokOnly": 360,
-    "bothOnly": 85,
-    "instagramOnly": 16,
+    "tiktokOnly": 406,
+    "bothOnly": 98,
+    "instagramOnly": 19,
     "allThree": 13
   },
   "level": [
-    ["Nano",370],
-    ["Micro",90],
-    ["Mid",12],
+    ["Nano",417],
+    ["Micro",103],
+    ["Mid",14],
     ["Macro",1],
     ["Mega",1]
   ],
-  "total": [474,610]
+  "total": [536,690]
 };
