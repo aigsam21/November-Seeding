@@ -7,12 +7,14 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@hafsa_ugc0",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       },
       {
         "platform": "Instagram",
-        "url": "https://www.instagram.com/hafsa_ugc0/",
-        "from_video_url": false
+        "url": "https://www.instagram.com/hafsa_usamaxo/",
+        "from_video_url": false,
+        "source": "manual"
       }
     ],
     "owners": [
@@ -27,12 +29,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@aid.cco",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/aid.cco/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "manual"
       }
     ],
     "owners": [
@@ -47,7 +45,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@jinrrrhapp94",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -62,7 +61,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@d1shi_786",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -77,12 +77,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@rosaline_cavline",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/rosaline_cavline/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -95,9 +91,10 @@
     "level": "Mid",
     "profiles": [
       {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/ichrakkhachnaoui/",
-        "from_video_url": false
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@ichrakkhachnaoui",
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -112,7 +109,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@gabrielafrancisca23",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -127,7 +125,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@umizarinn",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -142,7 +141,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@pr33t_bains_beautybliss",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -157,7 +157,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@andradac7",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -172,7 +173,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@nayely.lly",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -187,7 +189,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@eelisaim",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -202,7 +205,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@m8rcia",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -217,7 +221,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@karlandc",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -232,7 +237,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@vickicrx",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -247,7 +253,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@itsnada431",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -262,7 +269,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@cazb1990",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -277,7 +285,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@oshun_goddesss",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -292,7 +301,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@minadkinsssbeauty",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -307,7 +317,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@itsmonroe18",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -322,7 +333,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@miss_chaynaya",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -337,7 +349,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@nereavimi_",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -352,27 +365,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@aise.tafa",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/aise.tafa/",
-        "from_video_url": false
-      }
-    ],
-    "owners": [
-      "신유"
-    ]
-  },
-  {
-    "creator": "marleneprettygirl",
-    "followers": 40200,
-    "level": "Micro",
-    "profiles": [
-      {
-        "platform": "TikTok",
-        "url": "https://www.tiktok.com/@yuliwiwis",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -387,7 +381,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@normaspamer",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -402,7 +397,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@nanamadat",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -417,7 +413,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@vvalenzu_",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -432,7 +429,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@im.marthachoi",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -447,12 +445,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@makeupwithzuhal",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/makeupwithzuhal/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -467,12 +461,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@romismina",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/romismina/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -487,7 +477,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@maspasi",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -502,7 +493,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@saralombao",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -515,9 +507,10 @@
     "level": "Micro",
     "profiles": [
       {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/zeidyabril/",
-        "from_video_url": false
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@zeidyabril",
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -532,7 +525,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@aleecleerc",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -547,12 +541,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@_wendyjimnez",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/_wendyjimnez/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -567,7 +557,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@11meryj",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -582,7 +573,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@corezam7",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -597,7 +589,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@albirulis1",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -612,7 +605,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@jessica.p.90",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -627,7 +621,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mxevfx_",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -642,7 +637,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@cestclaireenfait",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -657,7 +653,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@janisnnn",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -672,7 +669,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@beachbumwisdom",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -687,7 +685,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@3nnebeauty",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -702,7 +701,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@youluvdestinyy",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -717,7 +717,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@pardesi_011",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -732,12 +733,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@alessiaspina88",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/alessiaspina88/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -752,7 +749,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mothadct",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -767,7 +765,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ny.krishon",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -782,12 +781,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@leidyfz5",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/leidyfz5/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -802,7 +797,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@sucredecoco",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -817,7 +813,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lifeftliv",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -832,7 +829,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@sofiasantanderg",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -847,12 +845,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@anaasensiog",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/anaasensiog/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -867,7 +861,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@salo_butterfly",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -882,7 +877,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@jade_lewisss",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -897,7 +893,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@andreeagarzaaa",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -912,7 +909,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@johannvlr",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -927,7 +925,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@zxaral",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -942,7 +941,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@danick19_",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -957,7 +957,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@secretlifeofjayme",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -972,7 +973,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@cubantaurus",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -987,7 +989,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@katiechaau",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1002,7 +1005,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@wiem_louhichi",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1017,12 +1021,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@douceur.girl",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/douceur.girl/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1037,7 +1037,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@courtney_lg",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1052,7 +1053,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@notguida",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1067,7 +1069,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@margherita_iosa",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1082,7 +1085,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@sabeenakhatri",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1097,12 +1101,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@antoninafbn",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/antoninafbn/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1117,7 +1117,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@naomibells.dynasty",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1132,7 +1133,24 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@cawoods70",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
+      }
+    ],
+    "owners": [
+      "신유"
+    ]
+  },
+  {
+    "creator": "marleneprettygirl",
+    "followers": 15000,
+    "level": "Micro",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@marleneprettygirl",
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1147,7 +1165,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@blairmon4ir",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1162,7 +1181,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@_sweet.little_pi3",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1177,7 +1197,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ferisoriano",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -1192,7 +1213,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@luzzpitaa",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -1207,12 +1229,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@dianadiaz.95",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/dianadiaz.95/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1227,7 +1245,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mirygp",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1241,8 +1260,9 @@
     "profiles": [
       {
         "platform": "Instagram",
-        "url": "https://www.instagram.com/sidraadnan321/",
-        "from_video_url": false
+        "url": "https://www.instagram.com/sidra_adnan321/",
+        "from_video_url": false,
+        "source": "manual"
       }
     ],
     "owners": [
@@ -1257,7 +1277,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@orsolinicamilla",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1272,7 +1293,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@_just_janelle_",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1287,12 +1309,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@makemoneywithduchess",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/makemoneywithduchess/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1307,7 +1325,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@karina.carrizaless",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -1322,12 +1341,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@katrina.richards5",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/katrina.richards5/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1342,12 +1357,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@bellareneens",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/bellareneens/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1362,12 +1373,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@pistacchiou.2.0",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/pistacchiou.2.0/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1382,12 +1389,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@keithaskinjourney",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/keithaskinjourney/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1402,7 +1405,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@rosehomes.bg",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1417,7 +1421,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mayalisalily",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1432,7 +1437,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@solo.giorgia0",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1447,7 +1453,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@jxspreetsekhon",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1462,12 +1469,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@itsssjossiee",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/itsssjossiee/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1482,12 +1485,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@karenfloresi",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/karenfloresi/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "manual"
       }
     ],
     "owners": [
@@ -1502,7 +1501,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@claudia.pellicciaro",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1517,7 +1517,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@miriiamm22",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1532,7 +1533,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@perfectlyimperfect_86",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1547,7 +1549,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@sindar.mm",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -1562,12 +1565,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@the.midlife.glow",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/the.midlife.glow/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1582,7 +1581,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@elizabethbeauty07",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -1597,7 +1597,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@izasgj",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1612,7 +1613,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@belebae",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1627,7 +1629,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@niccss.perez",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1642,12 +1645,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@skindeepmegan",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/skindeepmegan/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1662,7 +1661,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@salmacherry",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1677,7 +1677,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@prestigepls",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1692,7 +1693,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mrsguptasquared",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -1707,7 +1709,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@melanieriosrs",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1722,7 +1725,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@charliehofste",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1737,7 +1741,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lau.viniegra",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1752,12 +1757,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@si.b4l",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/si.b4l/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1772,7 +1773,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mua_sarusa",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1787,12 +1789,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@jenzibb",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/jenzibb/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "manual"
       }
     ],
     "owners": [
@@ -1807,12 +1805,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ercia_dims",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/ercia_dims/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1827,12 +1821,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@allyy2631",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/allyy2631/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1847,7 +1837,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@tyzzie_",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1862,12 +1853,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@bymary.studio",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/bymary.studio/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1880,9 +1867,10 @@
     "level": "Micro",
     "profiles": [
       {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/mariduque29/",
-        "from_video_url": false
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@mariduque29",
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1895,9 +1883,10 @@
     "level": "Micro",
     "profiles": [
       {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/richika.sojitra/",
-        "from_video_url": false
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@richika.sojitra",
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1912,7 +1901,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ilianacoronadoespinoza",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1927,7 +1917,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@elyyloves",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1940,9 +1931,10 @@
     "level": "Nano",
     "profiles": [
       {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/facestoriesbysimran/",
-        "from_video_url": false
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@facestoriesbysimran",
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1957,7 +1949,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lizrestrepomiaw",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -1972,7 +1965,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@trishya51",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -1987,7 +1981,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@vicspinno",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2002,7 +1997,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@anahicharlesugc",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -2017,7 +2013,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@hey.itsolga",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2032,12 +2029,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@giorgy2709",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/giorgy2709/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2052,7 +2045,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@raycermrc",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2067,7 +2061,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@sais787",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -2082,7 +2077,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@diana.marynyak02",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2097,7 +2093,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@jerni.mom.ugc",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -2112,7 +2109,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@glowwithmag",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2127,12 +2125,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@gentaavdiji",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/gentaavdiji/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2147,7 +2141,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lalutabeauty",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2162,7 +2157,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@leean.na",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2177,7 +2173,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@yarimarriveraa",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -2192,7 +2189,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ewelina_solak",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2207,12 +2205,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ela.dolsi",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/ela.dolsi/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2227,7 +2221,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@danigonzalezugc",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2242,7 +2237,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@isaanyaa",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2257,7 +2253,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@rossana_perillo",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2272,7 +2269,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@jess.e29",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2287,7 +2285,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@eshikathapa11",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2302,12 +2301,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@bina_benhumea",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/bina_benhumea/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2322,7 +2317,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@sienna_pearl1",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2337,7 +2333,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@sameeta_joshi99",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2352,7 +2349,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@dominika.dzija",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2367,7 +2365,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@poppyleanne",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2382,7 +2381,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@klaudiaulkowska",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2397,7 +2397,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@xami1707x",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2412,7 +2413,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@nikolsergio",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2427,7 +2429,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@sam13568",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2442,7 +2445,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@danielrdz__",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -2457,7 +2461,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@abigloow",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -2472,7 +2477,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ariannazenna1",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2487,7 +2493,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@filmedbyazalea",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -2502,7 +2509,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mariboohvm",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2517,7 +2525,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lifewithtasha.m",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -2532,7 +2541,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@bukowczanka",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2547,12 +2557,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@stressfreewithjamie",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/stressfreewithjamie/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2567,7 +2573,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@get.ready.with.ariann",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2582,7 +2589,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@adinaa.aa",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2597,7 +2605,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@viviendoenitaliaa",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2612,7 +2621,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@bibiyordanova",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2627,7 +2637,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@alessiacampesan",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2642,7 +2653,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@iamtomasin",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2657,7 +2669,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@darkskinsoma",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2672,7 +2685,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lixaaa222",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2687,7 +2701,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@elizcurvy",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -2702,7 +2717,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@1madziula",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2717,7 +2733,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@deadcupidbby",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2732,12 +2749,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ashmeeta7",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/ashmeeta7/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2752,7 +2765,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@die.dounya",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2767,12 +2781,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@annaxing94",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/annaxing94/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2787,12 +2797,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@isa.isa.ugc",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/isa.isa.ugc/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2807,12 +2813,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mitchellmateketa",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/mitchellmateketa/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2827,7 +2829,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@l4mebe4n",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2842,7 +2845,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@by.micaaela",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2856,8 +2860,9 @@
     "profiles": [
       {
         "platform": "TikTok",
-        "url": "https://www.tiktok.com/@itsary777",
-        "from_video_url": true
+        "url": "https://www.tiktok.com/@aryyyteeze",
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2872,7 +2877,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@tigeroll97",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2887,7 +2893,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@skincare.lover_101",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2902,7 +2909,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@shanel.mn",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -2917,7 +2925,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@_meli.beauty_",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2932,7 +2941,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@yolychang",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2947,7 +2957,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@snigdhabhadra1",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2962,7 +2973,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@bynatkaaa",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2977,12 +2989,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@luz.ugcglow",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/luz.ugcglow/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -2997,12 +3005,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@cleidyramirez818",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/cleidyramirez818/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3017,7 +3021,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@marynayanko",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3030,9 +3035,10 @@
     "level": "Nano",
     "profiles": [
       {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/znbofficiall/",
-        "from_video_url": false
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@znbofficiall",
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3047,7 +3053,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@totallyarii28",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -3062,12 +3069,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@glow_mami",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/glow_mami/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3082,7 +3085,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@jhocrist",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3097,7 +3101,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@miso.ugc",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3112,7 +3117,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mayaklimek",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3127,7 +3133,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@nwamakamadu",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -3142,7 +3149,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@fabio_skincare",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3157,7 +3165,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@olileksy",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3172,7 +3181,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@inuyashiky",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -3185,9 +3195,10 @@
     "level": "Nano",
     "profiles": [
       {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/aisha_bhattarai_/",
-        "from_video_url": false
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@aisha_bhattarai_",
+        "from_video_url": false,
+        "source": "manual"
       }
     ],
     "owners": [
@@ -3200,9 +3211,10 @@
     "level": "Nano",
     "profiles": [
       {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/mayoudusud/",
-        "from_video_url": false
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@mayoudusud",
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3217,7 +3229,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@loviu.am",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3232,7 +3245,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@beccas99",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3247,7 +3261,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@_alexia.cl",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3262,7 +3277,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lifeofpheez",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3277,7 +3293,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@its__nai",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -3292,7 +3309,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@isophibr",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3307,7 +3325,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@infohomehaven",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -3322,7 +3341,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@glowskin.viki",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3337,12 +3357,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@heyitshasini",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/heyitshasini/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3357,7 +3373,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@sammyespiga_",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3372,7 +3389,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@sara.mafia",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3387,7 +3405,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@miiamelias",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3402,7 +3421,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@anu.phuyal0",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3417,7 +3437,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@maseehan",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -3432,7 +3453,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@slodkakorcia2",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3447,7 +3469,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@simrang_42",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3462,7 +3485,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@trannchristinee",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3477,7 +3501,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@deocean_ugc",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3492,7 +3517,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@dian40ed",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3507,7 +3533,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lizzyrlp",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3522,7 +3549,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@juliet_guliet",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3537,12 +3565,14 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@_virginia_mae_",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "manual"
       },
       {
         "platform": "Instagram",
         "url": "https://www.instagram.com/_virginia_mae_/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "manual"
       }
     ],
     "owners": [
@@ -3557,7 +3587,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@monse_mkp",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -3572,7 +3603,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@amelunav",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3586,13 +3618,15 @@
     "profiles": [
       {
         "platform": "TikTok",
-        "url": "https://www.tiktok.com/@vehgomes8",
-        "from_video_url": true
+        "url": "https://www.tiktok.com/@Vehgomes8",
+        "from_video_url": false,
+        "source": "manual"
       },
       {
         "platform": "Instagram",
         "url": "https://www.instagram.com/vehgomes_/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "manual"
       }
     ],
     "owners": [
@@ -3607,12 +3641,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@maram.habib68",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/maram.habib68/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3627,12 +3657,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ewaopolska85",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/ewaopolska85/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3647,7 +3673,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@itstellara",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3662,7 +3689,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@werkazbyrowska",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3677,7 +3705,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ishitapremnath.ugc",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3692,7 +3721,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@justchloe.xo",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3707,7 +3737,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@giuliapallina00",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3722,7 +3753,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@sggm07",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3737,7 +3769,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@itsmeclo02",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3752,7 +3785,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mireacastellinimakeup",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3767,7 +3801,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@jncs817",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -3782,7 +3817,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@comfort_in_skin",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -3797,7 +3833,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@rebeca.leyvas",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -3812,12 +3849,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@nathalird07",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/nathalird07/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3832,12 +3865,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@pamrodrix",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/pamrodrix/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3852,7 +3881,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@asymetryczna",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3867,7 +3897,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@skin_lover50",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3882,7 +3913,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@trise_lovely",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3897,7 +3929,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ainhoahemms",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3912,7 +3945,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@amelyvintage",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3927,12 +3961,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@karolinapaz_artist",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/karolinapaz_artist/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3947,7 +3977,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@esmehealthcoach",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3962,7 +3993,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@rumikayy",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3977,12 +4009,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@daismichelleh",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/daismichelleh/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -3997,7 +4025,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lidiamonroe",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4012,12 +4041,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@alexisbizemakeup",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/alexisbizemakeup/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4032,7 +4057,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ola.celuch",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4047,7 +4073,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@karenvpacheco_",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4062,7 +4089,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@vero.grr",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4077,7 +4105,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@naciav_",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4092,12 +4121,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@cherryliqueurss",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/cherryliqueurss/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4112,12 +4137,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@beautybynuma15",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/beautybynuma15/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4132,7 +4153,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@yourgirlayeh",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4147,12 +4169,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@gurlytales",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/gurlytales/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4165,9 +4183,10 @@
     "level": "Nano",
     "profiles": [
       {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/beccarsimag/",
-        "from_video_url": false
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@beccarsimag",
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4182,7 +4201,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@paoriosgo",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4197,7 +4217,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@josselynva",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4212,7 +4233,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@jaquimeraz15",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -4227,7 +4249,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ivetterl87",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4242,7 +4265,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@patka._102",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4257,7 +4281,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@elisa.degiacomo",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4272,7 +4297,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@osvoyacontar",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4287,12 +4313,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@thedianaaura",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/thedianaaura/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4307,7 +4329,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@dikshyakafle815",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -4322,7 +4345,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@amyalexandraaaaa",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4337,12 +4361,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@2puppiessx",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/2puppiessx/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "manual"
       }
     ],
     "owners": [
@@ -4357,7 +4377,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@biduski",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4372,7 +4393,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@elblogdelabeauty",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4387,7 +4409,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@__its.chloee",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4402,12 +4425,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@schwartz_content",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/schwartz_content/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4422,7 +4441,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@dailyjotaeme",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4437,7 +4457,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@faeriby",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4452,12 +4473,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@anaivistyle",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/anaivistyle/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4472,7 +4489,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@callmewendy__",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4487,7 +4505,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@aneromx",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4502,7 +4521,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@aleja.glowup",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4517,7 +4537,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@kutsimonstr",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4532,7 +4553,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@jjstiktokreviews",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4547,7 +4569,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@yamilet_ramirez21",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4562,12 +4585,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@guadalupe22011",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/guadalupe22011/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4580,9 +4599,10 @@
     "level": "Nano",
     "profiles": [
       {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/yulpmtz/",
-        "from_video_url": false
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@yulpmtz",
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4595,9 +4615,10 @@
     "level": "Nano",
     "profiles": [
       {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/auroraagregori/",
-        "from_video_url": false
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@auroraagregori",
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4612,7 +4633,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@soyyadira97",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -4627,7 +4649,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mangos.l",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4642,7 +4665,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@joss07215",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4657,12 +4681,14 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@leannes_beauty_spot",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "manual"
       },
       {
         "platform": "Instagram",
         "url": "https://www.instagram.com/leannes_beauty_spot/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "manual"
       }
     ],
     "owners": [
@@ -4677,12 +4703,14 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@hola.marielaxo",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "manual"
       },
       {
         "platform": "Instagram",
         "url": "https://www.instagram.com/hola.mariela/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "manual"
       }
     ],
     "owners": [
@@ -4697,7 +4725,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@kylee.rinker",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4712,7 +4741,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@nicoletta150",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4727,12 +4757,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@heidihoothis",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/heidihoothis/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4747,7 +4773,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mesha.98",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4762,7 +4789,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@martinaangeii",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4777,7 +4805,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mayra.santa.cosme",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4792,7 +4821,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@isabelolvera135",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4807,12 +4837,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@intermanka",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/intermanka/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4827,7 +4853,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@donnadegierx",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4842,7 +4869,8 @@
       {
         "platform": "Instagram",
         "url": "https://www.instagram.com/hitasha.sachdeva/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "manual"
       }
     ],
     "owners": [
@@ -4857,7 +4885,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@janeconsuegra8",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4872,7 +4901,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@olivianestorx",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4887,12 +4917,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@rofiaa.b",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/rofiaa.b/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4907,7 +4933,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@xxiblanca",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4922,7 +4949,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@irmi90",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4937,12 +4965,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@sztukaogarniania",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/sztukaogarniania/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4957,7 +4981,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@fede_beauty1",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4972,7 +4997,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@aurora_bizzarro",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -4987,7 +5013,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@enrichd.beauty",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5002,12 +5029,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@tainagringa",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/tainagringa/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5022,7 +5045,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@janusowa_",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5036,8 +5060,9 @@
     "profiles": [
       {
         "platform": "TikTok",
-        "url": "https://www.tiktok.com/@intensearte_",
-        "from_video_url": true
+        "url": "https://www.tiktok.com/@intensearte",
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5052,12 +5077,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@kbeautymarta",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/kbeautymarta/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5072,7 +5093,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@96mariat",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5087,7 +5109,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@luxrview",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5102,7 +5125,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@b.loves.life.styl",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5117,7 +5141,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@glowyoungnyc",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5132,7 +5157,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@elianyabstengo",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5147,7 +5173,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@skincare.455",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5162,12 +5189,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@khadia.ugc",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/khadia.ugc/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5182,12 +5205,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@debbieelifestyle",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/debbieelifestyle/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5202,12 +5221,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@adi_thatblondie",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/adi_thatblondie/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5222,7 +5237,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@kylaleone",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5237,7 +5253,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@gloryaa__3",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5252,12 +5269,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@heeartyouu",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/heeartyouu/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5272,7 +5285,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@keei_diaz",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -5287,7 +5301,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@betts.r",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5302,7 +5317,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@eraofalena",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5317,7 +5333,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@susitaaron",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5332,7 +5349,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@_luz._.dominguez_",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5347,12 +5365,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@heykathee",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/heykathee/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5367,7 +5381,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@dailyvivx",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5382,7 +5397,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@rosibubble0",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5397,7 +5413,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lucianyreyes99",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5412,7 +5429,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@karenugcstudio",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5427,7 +5445,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@purpleworld3513",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5442,7 +5461,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@_li.luisa_",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5457,7 +5477,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@glow.with.dora.beauty7",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -5472,7 +5493,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@kari_mttts",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -5487,7 +5509,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@rosie.luv_ugc",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5502,7 +5525,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mildredbcs",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5517,7 +5541,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@chronicglam",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5532,12 +5557,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@daily.korea.finds",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/daily.korea.finds/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5552,12 +5573,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@aga.creates",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/aga.creates/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5572,12 +5589,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@iratxecanobeauty",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/iratxecanobeauty/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5592,7 +5605,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@vanessaaabellonii",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5607,7 +5621,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@rawan.asad04",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -5622,7 +5637,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lincortes",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5637,7 +5653,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@heyitsmont",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5652,7 +5669,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@hejvaleri",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5667,12 +5685,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@anet_beauty0",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/anet_beauty0/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "manual"
       }
     ],
     "owners": [
@@ -5687,7 +5701,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@binteeyyyy",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5702,7 +5717,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@elina.macht",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5717,12 +5733,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@made.by.nicole.pl",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/made.by.nicole.pl/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5737,12 +5749,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@_rickisantos_",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/_rickisantos_/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5757,7 +5765,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ashleypefok",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5772,7 +5781,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@leeenagor",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5787,7 +5797,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@danniijurgele",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5802,7 +5813,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@sarah_sagana",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5817,7 +5829,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@goodoneden",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5832,7 +5845,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@__kelzz",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5847,7 +5861,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@kinga.skincare",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5862,7 +5877,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mymhood",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5877,12 +5893,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@garalejandra",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/garalejandra/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5897,7 +5909,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@wls_lena",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5912,12 +5925,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@itsgirliana",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/itsgirliana/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5932,12 +5941,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@aracelykinson",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/aracelykinson/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5952,12 +5957,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@.carla.am",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/.carla.am/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5972,7 +5973,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ewelina_beauty",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -5987,7 +5989,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@iztimlife",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -6002,7 +6005,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@tessamascott",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6017,7 +6021,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@elisaalauda",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6032,7 +6037,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@333lavinia",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6047,7 +6053,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@cinnamonlevani",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6062,7 +6069,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@403beaute",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6077,7 +6085,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@gabywn94",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6092,7 +6101,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@_byolusia_",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6107,7 +6117,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@gloriamakeupart",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6122,7 +6133,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@valeryamakeup",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6137,12 +6149,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@glowwithme8146",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/glowwithme8146/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6157,7 +6165,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@bwithaz",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6172,7 +6181,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@scarletmtapia",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6187,7 +6197,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@grace6t1",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -6202,7 +6213,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@inspirationinsimplicity",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6217,7 +6229,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@__loshadka___",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6232,7 +6245,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@alexiavivoo",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6247,7 +6261,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@katarzyna.ciecka.roman",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6262,7 +6277,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@itssilentlara",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6277,12 +6293,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@marcioooch",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/marcioooch/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6297,7 +6309,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@glamwithericaa",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6312,7 +6325,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@dianitahdz95",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6327,7 +6341,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@kelzzbeauty",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6342,7 +6357,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@marisolamezcuasol",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6357,7 +6373,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@karlavilledar",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6372,7 +6389,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@boucle.dor140",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6387,7 +6405,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@littlewhitebu",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6402,7 +6421,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@valeriacotavaldez",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6417,7 +6437,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@dana_nails_tester",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6432,7 +6453,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@elenadecelis97",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6447,7 +6469,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@cristinamoraa_",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6462,7 +6485,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@beauty.buzz8",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6477,7 +6501,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@niya.journal",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -6492,7 +6517,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@itzelleines",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -6507,7 +6533,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mimitobiaaa",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6522,7 +6549,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@perlawase",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6537,12 +6565,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lismontoya84",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/lismontoya84/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6557,7 +6581,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@yaivarmar",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6572,7 +6597,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@martuha95",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6587,7 +6613,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@yulia.yanchynska",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6602,7 +6629,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@skeisham",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6615,9 +6643,10 @@
     "level": "Nano",
     "profiles": [
       {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/freshglowskin/",
-        "from_video_url": false
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@freshglowskin",
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6632,7 +6661,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@charisse_daily",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -6647,7 +6677,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@simran_nijhon_",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6662,12 +6693,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@taniag.ugc",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/taniag.ugc/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6682,7 +6709,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lina_testet",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6697,7 +6725,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@aniiik.s",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6712,7 +6741,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@jjoonie_7",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6727,7 +6757,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@sn.lifeart",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6742,7 +6773,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@corneliazz",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6757,7 +6789,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@zee.log",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6772,7 +6805,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@thesimplejam",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6787,7 +6821,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@astridnor12",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6802,7 +6837,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@pachnideko",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6817,12 +6853,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@glow.andra",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/glow.andra/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6837,7 +6869,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@aiisnpy",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6852,12 +6885,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@okiem.fizyka",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/okiemfizyka/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "manual"
       }
     ],
     "owners": [
@@ -6872,7 +6901,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ameliajz",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6887,7 +6917,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@claiiirels",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6902,7 +6933,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@najdukm",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6917,7 +6949,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@gabuumoca",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -6932,7 +6965,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mikalinarylance",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -6947,12 +6981,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ashmi.diaries",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/ashmi.diaries/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6967,12 +6997,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@marti.beautymua",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/marti.beautymua/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -6987,12 +7013,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@angelbycupid",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/angelbycupid/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7007,7 +7029,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@anjalioni",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -7022,7 +7045,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@elvi_content",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7037,7 +7061,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@elliee.saa",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7052,7 +7077,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@nanayegift",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7067,7 +7093,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mariaammolinaa",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7082,7 +7109,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@iav.89",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7095,9 +7123,16 @@
     "level": "Nano",
     "profiles": [
       {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@mahekxp25",
+        "from_video_url": false,
+        "source": "manual"
+      },
+      {
         "platform": "Instagram",
         "url": "https://www.instagram.com/mahekxp25/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "manual"
       }
     ],
     "owners": [
@@ -7110,9 +7145,10 @@
     "level": "Nano",
     "profiles": [
       {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/wellnesswithprime/",
-        "from_video_url": false
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@wellnesswithprime",
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7127,7 +7163,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lala.matters",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7142,7 +7179,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@kaklex_1",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7156,8 +7194,9 @@
     "profiles": [
       {
         "platform": "TikTok",
-        "url": "https://www.tiktok.com/@l.ubovs",
-        "from_video_url": true
+        "url": "https://www.tiktok.com/@lubov.keler",
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7172,7 +7211,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@muamarti_",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7187,12 +7227,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@katyalee",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/katyalee/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7207,7 +7243,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lia00372",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7222,7 +7259,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@raffyjaninb",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7237,7 +7275,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@whatcarlyeats_",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7252,7 +7291,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@kaur_0501",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -7267,7 +7307,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ifedolaaa",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -7282,7 +7323,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@hillaryskincare",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7297,12 +7339,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@katarzynabeauty435",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/katarzynabeauty435/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7317,7 +7355,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@skarlethsandoval08",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7332,12 +7371,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@doriloveskincare",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/doriloveskincare/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7352,7 +7387,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@julita.zalewska",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7367,7 +7403,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@clra.schrvl",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7382,7 +7419,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@laurafinoia",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7397,7 +7435,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@nila.reviews",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7412,7 +7451,8 @@
       {
         "platform": "Instagram",
         "url": "https://www.instagram.com/anina_koturbash_/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "manual"
       }
     ],
     "owners": [
@@ -7427,7 +7467,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@karenvallarta",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7442,7 +7483,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@constanza.fr1",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7457,7 +7499,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@cbs_greyskin",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7472,7 +7515,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@dewyface.co",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7487,7 +7531,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@klaudiamatczuk",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7502,7 +7547,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@anyai.ra",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7517,12 +7563,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@beautyfinds.lm",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/beautyfinds.lm/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7537,7 +7579,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@simplyjojo10",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7552,12 +7595,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@neshathaya",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/neshathaya/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7572,7 +7611,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@riesdiaries07",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7587,12 +7627,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@rachel_berg2",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/rachel_berg2/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7607,12 +7643,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@viktoriia_ugc_canada",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/viktoriia_ugc_canada/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7627,7 +7659,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@elenasoriag",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7642,12 +7675,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@multiverse_of_beauty_",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/multiverse_of_beauty_/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7662,12 +7691,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@rossvna",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/rossvna/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7682,7 +7707,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@m_balanda",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7697,7 +7723,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@moonlitlizzie",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7712,7 +7739,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@victoriarashad",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7727,7 +7755,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@norabeltran4",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7742,7 +7771,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@romaszkoizabela",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7757,12 +7787,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@nydjenn",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/nydjenn/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7777,7 +7803,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@domibee.daily",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7792,12 +7819,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@kml_ptk",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/kml_ptk/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7812,12 +7835,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@cindycooper01",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/cindycooper01/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7832,7 +7851,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@breeze_daily",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7847,7 +7867,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@itsvioletag",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7862,7 +7883,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lizzy.glez7",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7877,12 +7899,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@shopwithabby.edit",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/shopwithabby.edit/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7897,7 +7915,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@skin1.0.1",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "manual"
       }
     ],
     "owners": [
@@ -7912,12 +7931,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@abisgirly",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/abisgirly/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7932,12 +7947,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@atlz.beauty",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/atlz.beauty/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7952,7 +7963,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ppaulinapawlowska",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7967,7 +7979,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@kattie_beautyland",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7982,7 +7995,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@beautymixuniverse",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -7997,7 +8011,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@neenyy_",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8012,7 +8027,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@aceroarianaa",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8027,7 +8043,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@its.julesr",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8042,7 +8059,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@zoemy_hidalgo",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8057,7 +8075,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@glowwithshobha",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8072,12 +8091,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ugcbyrebe",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/ugcbyrebe/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8092,7 +8107,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@wixosane_",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8107,12 +8123,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@feraragonp",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/feraragonp/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8127,7 +8139,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@jess_aesthetic5",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8142,7 +8155,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lilrenka",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8157,7 +8171,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@404.girl4",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -8172,7 +8187,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lifeluxury29",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8187,7 +8203,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@meruthgm",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8202,7 +8219,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mary.mary_mm",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8217,7 +8235,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@paulin_eczka",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8232,12 +8251,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@aubreythingugc",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/aubreythingugc/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8252,7 +8267,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@yan_gee_",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8267,12 +8283,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@itsvannher",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/itsvannher/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8287,7 +8299,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@mchllww._",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8302,7 +8315,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@peachymon",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8317,7 +8331,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@i_shubh_virk",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8332,7 +8347,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@j.imbierska",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8347,7 +8363,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@maneesa78",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8362,7 +8379,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@pauulaa_21",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8377,7 +8395,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@isabelcvillasmil",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8390,9 +8409,10 @@
     "level": "Nano",
     "profiles": [
       {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/0moonlightbae/",
-        "from_video_url": false
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@0moonlightbae",
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8407,12 +8427,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@seabeach1100",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/seabeach1100/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8427,7 +8443,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@marialamakeup",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8442,7 +8459,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@gtzmich",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
@@ -8457,7 +8475,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@glossyjessyuh",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8472,7 +8491,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@glow.with.karo",
-        "from_video_url": true
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8487,12 +8507,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@odalisrivass",
-        "from_video_url": false
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/odalisrivass/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8507,7 +8523,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@skincarewithpharita",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8522,12 +8539,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@isvanessa_pao",
-        "from_video_url": true
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/isvanessa_pao/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8542,7 +8555,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@_madalina.mocanu_",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8557,7 +8571,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@lar4_http",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "source_list"
       }
     ],
     "owners": [
@@ -8572,7 +8587,8 @@
       {
         "platform": "Instagram",
         "url": "https://www.instagram.com/bybi.nita/",
-        "from_video_url": false
+        "from_video_url": false,
+        "source": "manual"
       }
     ],
     "owners": [
@@ -8587,7 +8603,8 @@
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@ferarmass",
-        "from_video_url": true
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
