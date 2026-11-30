@@ -69,6 +69,7 @@ const pairs = a => Array.from(
     <span class="secondary">/ ${a[2*i+1]}</span>`
 );
 
+
 // 01. Общие показатели
 
 root.innerHTML = `
@@ -206,7 +207,7 @@ ${heading('04', '콘텐츠가 게시된 플랫폼')}
 
 </section>
 
-<section>
+<section id="creator-levels">
 
 ${heading('05', '크리에이터 Level별 현황')}
 
@@ -242,7 +243,21 @@ ${levels.length
 
 </div>
 
-</section>`;
+</section>
+
+<section id="content-gallery">
+
+${heading('06', '전체 콘텐츠 현황 — 조회수 순')}
+
+<div id="gallery-summary" class="note">
+    콘텐츠 로딩 중...
+</div>
+
+<div id="gallery-grid" class="gallery-grid"></div>
+
+</section>
+`;
+
 
 // 02 и 03. KPI и просмотры
 
@@ -332,6 +347,7 @@ function render(groups) {
     `;
 }
 
+
 // Безопасные ссылки
 
 function link(v) {
@@ -348,7 +364,7 @@ function link(v) {
             <a href="${esc(u.href)}"
                target="_blank"
                rel="noopener noreferrer">
-               ${esc(v.platform)} ↗
+                ${esc(v.platform)} ↗
             </a>`;
         }
 
@@ -356,6 +372,7 @@ function link(v) {
 
     return '—';
 }
+
 
 // Нормализация ссылок
 
@@ -366,36 +383,45 @@ const norm = u => String(u ?? '')
 const code = u => String(u ?? '')
     .match(/\/(?:reels?|p|tv)\/([^/?#]+)/)?.[1];
 
+
+// Загрузка JSON
+
+async function getReportJSON(path) {
+
+    const response = await fetch(
+        './' + path + '?t=' + Date.now(),
+        {cache: 'no-store'}
+    );
+
+    if (!response.ok) {
+        throw new Error(path);
+    }
+
+    return response.json();
+}
+
+function asList(data, key) {
+
+    if (Array.isArray(data)) return data;
+
+    return Array.isArray(data?.[key])
+        ? data[key]
+        : [];
+}
+
+
 // Загрузка просмотров
 
 async function load(name, metric, input) {
 
     try {
 
-        const get = async p => {
-
-            const r = await fetch(
-                './' + p + '?t=' + Date.now(),
-                {cache: 'no-store'}
-            );
-
-            if (!r.ok) {
-                throw new Error(p);
-            }
-
-            return r.json();
-        };
-
         const [m, source] = await Promise.all([
-            get(metric),
-            get(input)
+            getReportJSON(metric),
+            getReportJSON(input)
         ]);
 
-        const src = Array.isArray(source)
-            ? source
-            : Array.isArray(source.videos)
-                ? source.videos
-                : [];
+        const src = asList(source, 'videos');
 
         const ids = new Set(
             src.map(v =>
@@ -433,9 +459,7 @@ async function load(name, metric, input) {
                     urls.has(norm(v.source_url))
                 );
 
-            if (!exact) {
-                continue;
-            }
+            if (!exact) continue;
 
             unique.set(
                 String(v.video_id),
@@ -464,6 +488,7 @@ async function load(name, metric, input) {
     }
 }
 
+
 // Первоначальное отображение
 
 const groups = [
@@ -480,6 +505,7 @@ const groups = [
 ];
 
 render(groups);
+
 
 // Независимая загрузка каждой платформы
 
@@ -500,3 +526,543 @@ load(
     groups[1] = result;
     render(groups);
 });
+
+
+// 05. Interactive creator levels
+
+function safeProfileURL(value) {
+
+    try {
+
+        const u = new URL(value);
+
+        if (
+            u.protocol === 'https:' &&
+            /(^|\.)(tiktok|instagram|youtube|facebook)\.com$/
+                .test(u.hostname)
+        ) return u.href;
+
+    } catch {}
+
+    return '';
+}
+
+function followerNumber(value) {
+
+    const s = String(value ?? '')
+        .trim()
+        .replace(/,/g, '');
+
+    const match = s.match(
+        /^(\d+(?:\.\d+)?)\s*([KM])?$/i
+    );
+
+    if (!match) return null;
+
+    return Number(match[1]) *
+        (match[2]?.toUpperCase() === 'M'
+            ? 1000000
+            : match[2]?.toUpperCase() === 'K'
+                ? 1000
+                : 1);
+}
+
+function creatorLevel(n) {
+
+    if (n === null) return '';
+    if (n < 10000) return 'Nano';
+    if (n < 50000) return 'Micro';
+    if (n < 100000) return 'Mid';
+    if (n < 500000) return 'Macro';
+
+    return 'Mega';
+}
+
+async function initCreatorLevels() {
+
+    const section = document.querySelector(
+        '#creator-levels'
+    );
+
+    if (!section) return;
+
+    const chart = section.querySelector('.chartcard');
+
+    try {
+
+        const raw = await getReportJSON('creators.json');
+
+        const unique = new Map();
+
+        for (const c of asList(raw, 'creators')) {
+
+            const id = String(
+                c.creator || c.creator_id ||
+                c.username || c.id || ''
+            ).trim().replace(/^@/, '');
+
+            if (!id) continue;
+
+            const followers = followerNumber(
+                c.followers ?? c.follower_count ??
+                c.followers_count ?? c.followerCount
+            );
+
+            const links = [];
+
+            function addLink(value) {
+
+                const url = safeProfileURL(value);
+
+                if (url && !links.includes(url)) {
+                    links.push(url);
+                }
+            }
+
+            [
+                c.profile_url,
+                c.profileUrl,
+                c.profile,
+                c.link,
+                c.url,
+                c.tiktok,
+                c.instagram
+            ].forEach(addLink);
+
+            const extra = c.links || c.profiles || [];
+
+            if (Array.isArray(extra)) {
+
+                extra.forEach(p => addLink(
+                    typeof p === 'string'
+                        ? p
+                        : p?.url || p?.link || p?.profile_url
+                ));
+
+            } else if (extra && typeof extra === 'object') {
+
+                Object.values(extra).forEach(p =>
+                    addLink(
+                        typeof p === 'string'
+                            ? p
+                            : p?.url || p?.link || p?.profile_url
+                    )
+                );
+            }
+
+            const key = id.toLowerCase();
+            const previous = unique.get(key);
+
+            unique.set(key, {
+                id,
+                followers: Math.max(
+                    followers ?? -1,
+                    previous?.followers ?? -1
+                ),
+                links: [...new Set([
+                    ...(previous?.links || []),
+                    ...links
+                ])]
+            });
+        }
+
+        const creators = [...unique.values()];
+
+        if (!creators.length) {
+            throw new Error('No creators found');
+        }
+
+        const order = [
+            'Nano', 'Micro', 'Mid', 'Macro', 'Mega'
+        ];
+
+        chart.innerHTML = order.map(level => {
+
+            const list = creators.filter(c =>
+                c.followers >= 0 &&
+                creatorLevel(c.followers) === level
+            ).sort((a, b) =>
+                b.followers - a.followers
+            );
+
+            if (!list.length) return '';
+
+            const percent = total[0]
+                ? list.length / total[0] * 100
+                : 0;
+
+            return `
+            <details class="creator-level">
+
+                <summary class="item level"
+                    style="grid-template-columns:100px 1fr 130px">
+
+                    <div>${esc(level)}</div>
+
+                    <div class="track">
+                        <div class="bar"
+                            style="width:${percent}%">
+                        </div>
+                    </div>
+
+                    <div class="nums">
+                        ${f(list.length)}명 ·
+                        ${percent.toFixed(1)}%
+                        <span class="level-arrow">⌄</span>
+                    </div>
+
+                </summary>
+
+                <div class="creator-level-list">
+
+                    ${table(
+                        ['Creator ID', '팔로워 수', 'Link'],
+                        list.map(c => [
+                            '',
+                            esc(c.id),
+                            f(c.followers),
+                            c.links.map(url => `
+                                <a href="${esc(url)}"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    ${url.includes('tiktok.com')
+                                        ? 'TikTok'
+                                        : url.includes('instagram.com')
+                                            ? 'Instagram'
+                                            : 'Profile'} ↗
+                                </a>
+                            `).join(' · ') || '—'
+                        ])
+                    )}
+
+                </div>
+
+            </details>`;
+
+        }).join('');
+
+        const unknown = creators.filter(
+            c => c.followers < 0
+        ).length;
+
+        if (unknown) {
+
+            chart.insertAdjacentHTML(
+                'beforeend',
+                `<p class="note">
+                    팔로워 수 미확인: ${f(unknown)}명
+                </p>`
+            );
+        }
+
+    } catch (error) {
+
+        console.error('Creator levels:', error);
+
+        chart.insertAdjacentHTML(
+            'beforeend',
+            '<p class="note">크리에이터 목록 로드 실패</p>'
+        );
+    }
+}
+
+
+// 06. All content gallery
+
+function galleryVideoId(v, platform) {
+
+    if (platform === 'Instagram') {
+
+        return code(v.url) ||
+            v.shortCode ||
+            v.video_id ||
+            '';
+    }
+
+    return String(v.video_id || '') ||
+        String(v.url || '')
+            .match(/\/video\/(\d+)/)?.[1] ||
+        '';
+}
+
+async function loadGalleryPlatform(
+    platform, input, metric
+) {
+
+    const source = asList(
+        await getReportJSON(input),
+        'videos'
+    );
+
+    let metrics = [];
+
+    if (metric) {
+
+        try {
+
+            metrics = asList(
+                await getReportJSON(metric),
+                'videos'
+            );
+
+        } catch (error) {
+
+            console.error(metric, error);
+        }
+    }
+
+    const byId = new Map();
+    const byUrl = new Map();
+
+    for (const m of metrics) {
+
+        const id = galleryVideoId(m, platform);
+
+        if (id) byId.set(id, m);
+
+        for (const url of [
+            m.url,
+            m.original_url,
+            m.source_url
+        ]) {
+
+            if (url) byUrl.set(norm(url), m);
+        }
+    }
+
+    const unique = new Map();
+
+    for (const s of source) {
+
+        const id = galleryVideoId(s, platform);
+
+        const m =
+            (id && byId.get(id)) ||
+            byUrl.get(norm(s.url)) ||
+            {};
+
+        const resolvedId =
+            galleryVideoId(m, platform) || id;
+
+        const key = resolvedId ||
+            norm(s.url);
+
+        if (!key || unique.has(key)) continue;
+
+        unique.set(key, {
+            ...m,
+            ...s,
+            platform,
+            url: m.url || s.url,
+            views: Number.isFinite(m.views) &&
+                m.views >= 0
+                ? m.views
+                : null,
+            cover_url: m.cover_url || null
+        });
+    }
+
+    return [...unique.values()];
+}
+
+function safeCoverPath(value) {
+
+    const path = String(value || '');
+
+    if (
+        /^covers\/(?:tiktok|instagram)\/[A-Za-z0-9_-]+\.(jpg|jpeg|png|webp)$/i
+            .test(path)
+    ) return './' + path;
+
+    return '';
+}
+
+function platformIcon(platform, url) {
+
+    if (platform === 'TikTok') return '♪';
+    if (platform === 'Instagram') return '◎';
+
+    if (
+        String(url).includes('youtube') ||
+        String(url).includes('youtu.be')
+    ) return '▶';
+
+    if (
+        String(url).includes('facebook') ||
+        String(url).includes('fb.watch')
+    ) return 'f';
+
+    return '↗';
+}
+
+function safeVideoURL(value) {
+
+    try {
+
+        const u = new URL(value);
+
+        if (
+            u.protocol === 'https:' &&
+            /(^|\.)(tiktok\.com|instagram\.com|youtube\.com|youtu\.be|facebook\.com|fb\.watch)$/
+                .test(u.hostname)
+        ) return u.href;
+
+    } catch {}
+
+    return '';
+}
+
+function renderGallery(videos) {
+
+    const grid = document.querySelector(
+        '#gallery-grid'
+    );
+
+    const summary = document.querySelector(
+        '#gallery-summary'
+    );
+
+    const sorted = [...videos].sort(
+        (a, b) =>
+            (b.views ?? -1) - (a.views ?? -1)
+    );
+
+    summary.textContent =
+        `전체 콘텐츠 ${f(sorted.length)}개 · ` +
+        `조회수 확인 ${f(sorted.filter(
+            v => v.views !== null
+        ).length)}개`;
+
+    grid.innerHTML = sorted.map(v => {
+
+        const cover = safeCoverPath(v.cover_url);
+        const url = safeVideoURL(v.url);
+
+        const icon = platformIcon(
+            v.platform, v.url
+        );
+
+        const platformClass =
+            v.platform === 'TikTok'
+                ? 'tiktok'
+                : v.platform === 'Instagram'
+                    ? 'instagram'
+                    : 'other';
+
+        const content = `
+            <div class="gallery-cover">
+
+                <div class="gallery-placeholder">
+                    <span>▶</span>
+                    <small>콘텐츠 보기</small>
+                </div>
+
+                ${cover ? `
+                    <img src="${esc(cover)}"
+                         loading="lazy"
+                         decoding="async"
+                         alt="${esc(v.creator || '')}">
+                ` : ''}
+
+                <span class="gallery-platform ${platformClass}"
+                      title="${esc(v.platform)}">
+                    ${icon}
+                </span>
+
+                <span class="gallery-views">
+                    ${v.views === null
+                        ? '조회수 미확인'
+                        : '▶ ' + f(v.views)}
+                </span>
+
+            </div>
+
+            <div class="gallery-info">
+
+                <strong class="gallery-creator">
+                    ${esc(v.creator || '—')}
+                </strong>
+
+                <div class="gallery-product">
+                    ${esc(v.product || '제품 미확인')}
+                </div>
+
+                <div class="gallery-meta">
+                    <span>${esc(v.country || '—')}</span>
+                    <span>${esc(v.owner || '—')}</span>
+                </div>
+
+            </div>`;
+
+        return url
+            ? `<a class="gallery-card"
+                  href="${esc(url)}"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  ${content}
+               </a>`
+            : `<div class="gallery-card">
+                  ${content}
+               </div>`;
+
+    }).join('');
+
+    grid.querySelectorAll('img').forEach(img => {
+
+        const hide = () => {
+            img.style.display = 'none';
+        };
+
+        img.addEventListener('error', hide);
+
+        if (img.complete && !img.naturalWidth) {
+            hide();
+        }
+    });
+}
+
+async function initContentGallery() {
+
+    const result = await Promise.allSettled([
+
+        loadGalleryPlatform(
+            'TikTok',
+            'tiktok_videos.json',
+            'metrics.json'
+        ),
+
+        loadGalleryPlatform(
+            'Instagram',
+            'instagram_videos.json',
+            'instagram_metrics.json'
+        ),
+
+        loadGalleryPlatform(
+            '기타',
+            'other_videos.json',
+            null
+        )
+
+    ]);
+
+    const videos = result.flatMap(r =>
+        r.status === 'fulfilled'
+            ? r.value
+            : []
+    );
+
+    renderGallery(videos);
+
+    if (result.some(r => r.status === 'rejected')) {
+
+        document.querySelector(
+            '#gallery-summary'
+        ).textContent += ' · 일부 데이터 로드 실패';
+    }
+}
+
+
+// Initialize new sections
+
+initCreatorLevels();
+initContentGallery();
