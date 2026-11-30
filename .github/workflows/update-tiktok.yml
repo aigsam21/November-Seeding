@@ -29,6 +29,7 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 180
+
     steps:
       - uses: actions/checkout@v4
 
@@ -36,20 +37,36 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Collect TikTok views from Apify
+      - name: Collect TikTok views and covers from Apify
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           TEST_MODE: ${{ inputs.test_mode || 'false' }}
           MISSING_ONLY: ${{ inputs.missing_only || 'false' }}
         run: node update_tiktok.mjs
 
-      - name: Save updated metrics.json
+      - name: Upload test results
+        if: ${{ inputs.test_mode == 'true' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: tiktok-test-results
+          path: |
+            metrics_test.json
+            covers_test/tiktok/
+          retention-days: 7
+
+      - name: Save updated metrics and covers
         if: ${{ inputs.test_mode == 'false' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add metrics.json
+
+          if [ -d covers/tiktok ]; then
+            git add covers/tiktok/
+          fi
+
           git diff --cached --quiet && exit 0
-          git commit -m "Update TikTok views from Apify"
+          git commit -m "Update TikTok views and covers from Apify"
           git pull --rebase origin main
           git push
