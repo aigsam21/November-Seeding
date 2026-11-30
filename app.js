@@ -1,4 +1,3 @@
-
 const f = n => Number(n || 0).toLocaleString('ko-KR');
 
 const esc = x => String(x ?? '').replace(
@@ -45,10 +44,6 @@ const owners = ['강미경', '신유', '유연식']
     );
 
 const total = DATA.total || [0, 0];
-
-const levels = Array.isArray(DATA.level)
-    ? DATA.level.filter(r => Number(r[1]) > 0)
-    : [];
 
 const venn = DATA.venn || {};
 
@@ -213,33 +208,7 @@ ${heading('05', '크리에이터 Level별 현황')}
 
 <div class="chartcard">
 
-${levels.length
-    ? levels.map(([n, c]) => {
-
-        const percent = total[0]
-            ? c / total[0] * 100
-            : 0;
-
-        return `
-        <div class="item level"
-             style="grid-template-columns:100px 1fr 110px">
-
-            <div>${esc(n)}</div>
-
-            <div class="track">
-                <div class="bar"
-                     style="width:${percent}%">
-                </div>
-            </div>
-
-            <div class="nums">
-                ${f(c)}명 · ${percent.toFixed(1)}%
-            </div>
-
-        </div>`;
-    }).join('')
-    : '<p class="note">크리에이터 레벨 데이터 집계 대기 중</p>'
-}
+<p class="note">크리에이터 데이터 로딩 중...</p>
 
 </div>
 
@@ -416,64 +385,11 @@ async function load(name, metric, input) {
 
     try {
 
-        const [m, source] = await Promise.all([
-            getReportJSON(metric),
-            getReportJSON(input)
-        ]);
-
-        const src = asList(source, 'videos');
-
-        const ids = new Set(
-            src.map(v =>
-                name === 'Instagram'
-                    ? code(v.url)
-                    : String(v.video_id || '')
-            ).filter(Boolean)
-        );
-
-        const urls = new Set(
-            src.map(v => norm(v.url)).filter(Boolean)
-        );
-
-        const unique = new Map();
-
-        for (const v of m.videos || []) {
-
-            if (
-                !v.video_id ||
-                !Number.isFinite(v.views) ||
-                v.views < 0
-            ) {
-                continue;
-            }
-
-            const exact =
-                ids.has(String(v.video_id)) ||
-                urls.has(norm(v.url)) ||
-                (
-                    v.original_url &&
-                    urls.has(norm(v.original_url))
-                ) ||
-                (
-                    v.source_url &&
-                    urls.has(norm(v.source_url))
-                );
-
-            if (!exact) continue;
-
-            unique.set(
-                String(v.video_id),
-                {...v, platform: name}
-            );
-        }
-
+        const videos = await loadGalleryPlatform(name, input, metric, true);
         return {
             name,
-            videos: [...unique.values()],
-            status: m.test_mode
-                ? '테스트'
-                : '수집 완료',
-            date: m.updated_at
+            videos: videos.filter(v => Number.isFinite(v.views) && v.views >= 0),
+            status: '수집 완료'
         };
 
     } catch (e) {
@@ -629,7 +545,7 @@ async function initCreatorLevels() {
                 c.instagram
             ].forEach(addLink);
 
-            const extra = c.links || c.profiles || [];
+            const extra = [c.profiles, c.links].flatMap(p => Array.isArray(p) ? p : p && typeof p === 'object' ? Object.values(p) : p ? [p] : []);
 
             if (Array.isArray(extra)) {
 
@@ -687,8 +603,8 @@ async function initCreatorLevels() {
 
             if (!list.length) return '';
 
-            const percent = total[0]
-                ? list.length / total[0] * 100
+            const percent = creators.length
+                ? list.length / creators.length * 100
                 : 0;
 
             return `
@@ -759,10 +675,7 @@ async function initCreatorLevels() {
 
         console.error('Creator levels:', error);
 
-        chart.insertAdjacentHTML(
-            'beforeend',
-            '<p class="note">크리에이터 목록 로드 실패</p>'
-        );
+        chart.innerHTML = '<p class="note">크리에이터 목록 로드 실패</p>';
     }
 }
 
@@ -786,7 +699,7 @@ function galleryVideoId(v, platform) {
 }
 
 async function loadGalleryPlatform(
-    platform, input, metric
+    platform, input, metric, strict = false
 ) {
 
     const source = asList(
@@ -808,6 +721,7 @@ async function loadGalleryPlatform(
         } catch (error) {
 
             console.error(metric, error);
+            if (strict) throw error;
         }
     }
 
@@ -816,7 +730,7 @@ async function loadGalleryPlatform(
 
     for (const m of metrics) {
 
-        const id = galleryVideoId(m, platform);
+        const id = String(galleryVideoId(m, platform) || '');
 
         if (id) byId.set(id, m);
 
@@ -834,7 +748,7 @@ async function loadGalleryPlatform(
 
     for (const s of source) {
 
-        const id = galleryVideoId(s, platform);
+        const id = String(galleryVideoId(s, platform) || '');
 
         const m =
             (id && byId.get(id)) ||
@@ -842,7 +756,7 @@ async function loadGalleryPlatform(
             {};
 
         const resolvedId =
-            galleryVideoId(m, platform) || id;
+            String(galleryVideoId(m, platform) || id || '');
 
         const key = resolvedId ||
             norm(s.url);
