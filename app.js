@@ -589,7 +589,7 @@ async function initCreatorLevels() {
         }
 
         const order = [
-            'Nano', 'Micro', 'Mid', 'Macro', 'Mega'
+            'Nano', 'Micro', 'Mid', 'Macro'
         ];
 
         chart.innerHTML = order.map(level => {
