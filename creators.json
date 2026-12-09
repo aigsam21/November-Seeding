@@ -2,13 +2,12 @@
   {
     "creator": "hafsa_ugc0",
     "followers": 140000,
-    "level": "Macro",
     "profiles": [
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@hafsa_ugc0",
         "from_video_url": false,
-        "source": "source_list"
+        "source": "manual"
       },
       {
         "platform": "Instagram",
@@ -19,44 +18,44 @@
     ],
     "owners": [
       "강미경"
-    ]
+    ],
+    "level": "Macro"
   },
   {
     "creator": "aid.cco",
     "followers": 110000,
-    "level": "Macro",
     "profiles": [
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@aid.cco",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Macro"
+  },
+  {
+    "creator": "jinrrrhapp94",
+    "followers": 94000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@jinrrrhapp94",
         "from_video_url": false,
         "source": "manual"
       }
     ],
     "owners": [
       "강미경"
-    ]
-  },
-  {
-    "creator": "jinrrrhapp94",
-    "followers": 94000,
-    "level": "Mid",
-    "profiles": [
-      {
-        "platform": "TikTok",
-        "url": "https://www.tiktok.com/@jinrrrhapp94",
-        "from_video_url": false,
-        "source": "source_list"
-      }
     ],
-    "owners": [
-      "강미경"
-    ]
+    "level": "Mid"
   },
   {
     "creator": "susetta930",
     "followers": 91300,
-    "level": "Mid",
     "profiles": [
       {
         "platform": "TikTok",
@@ -67,30 +66,7302 @@
     ],
     "owners": [
       "강미경"
-    ]
+    ],
+    "level": "Mid"
   },
   {
     "creator": "d1shi_786",
     "followers": 90500,
-    "level": "Mid",
     "profiles": [
       {
         "platform": "TikTok",
         "url": "https://www.tiktok.com/@d1shi_786",
-        "from_video_url": false,
-        "source": "source_list"
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
       "유연식"
-    ]
+    ],
+    "level": "Mid"
   },
   {
     "creator": "intentionedbeauty",
     "followers": 90300,
-    "level": "Mid",
     "profiles": [],
     "owners": [
       "유연식"
-    ]
+    ],
+    "level": "Mid"
   },
+  {
+    "creator": "giusy.g_",
+    "followers": 76500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@giusy.g_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Mid"
+  },
+  {
+    "creator": "gabrielafrancisca23",
+    "followers": 72600,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Mid"
+  },
+  {
+    "creator": "umizarinn",
+    "followers": 71200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@umizarinn",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Mid"
+  },
+  {
+    "creator": "pr33t_bains_beautybliss",
+    "followers": 67200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@pr33t_bains_beautybliss",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Mid"
+  },
+  {
+    "creator": "andradac7",
+    "followers": 60600,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Mid"
+  },
+  {
+    "creator": "giocede_",
+    "followers": 58500,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Mid"
+  },
+  {
+    "creator": "nayely.lly",
+    "followers": 57100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@nayely.lly",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Mid"
+  },
+  {
+    "creator": "eelisaim",
+    "followers": 56100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@eelisaim",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Mid"
+  },
+  {
+    "creator": "m8rcia",
+    "followers": 55300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@m8rcia",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Mid"
+  },
+  {
+    "creator": "karlandc",
+    "followers": 54300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@karlandc",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Mid"
+  },
+  {
+    "creator": "vickicrx",
+    "followers": 54300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@vickicrx",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Mid"
+  },
+  {
+    "creator": "cazb1990",
+    "followers": 52400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Mid"
+  },
+  {
+    "creator": "oshun_goddesss",
+    "followers": 51100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@oshun_goddesss",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Mid"
+  },
+  {
+    "creator": "minadkinsssbeauty",
+    "followers": 51100,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Mid"
+  },
+  {
+    "creator": "itsmonroe18",
+    "followers": 50300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@itsmonroe18",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Mid"
+  },
+  {
+    "creator": "miss_chaynaya",
+    "followers": 50300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@miss_chaynaya",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Mid"
+  },
+  {
+    "creator": "itsnada431",
+    "followers": 48600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@itsnada431",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "_laosamayor1",
+    "followers": 46200,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "0matchalatte_0",
+    "followers": 42100,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "nereavimi_",
+    "followers": 41900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@nereavimi_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "aise.tafa",
+    "followers": 40800,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "normaspamer",
+    "followers": 39600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@normaspamer",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "vvalenzu_",
+    "followers": 39200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@vvalenzu_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "nanamadat",
+    "followers": 38900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@nanamadat",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "im.marthachoi",
+    "followers": 38200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@im.marthachoi",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "makeupwithzuhal",
+    "followers": 37000,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "romismina",
+    "followers": 36800,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@romismina",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "maspasi",
+    "followers": 34600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@maspasi",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "rosaline_cavline",
+    "followers": 34100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@rosaline_cavline",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "saralombao",
+    "followers": 33700,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "zeidyabril",
+    "followers": 33400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@zeidyabril",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "aleecleerc",
+    "followers": 32300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@aleecleerc",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "_wendyjimnez",
+    "followers": 31100,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "11meryj",
+    "followers": 30900,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "corezam7",
+    "followers": 30300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@corezam7",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "albirulis1",
+    "followers": 29700,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "jessica.p.90",
+    "followers": 28800,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "morena_brr",
+    "followers": 28800,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "mxevfx_",
+    "followers": 27700,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "cestclaireenfait",
+    "followers": 27400,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "beachbumwisdom",
+    "followers": 27200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@beachbumwisdom",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "sianihigginson",
+    "followers": 27100,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "3nnebeauty",
+    "followers": 25800,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "babymaxi7_77",
+    "followers": 25500,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "youluvdestinyy",
+    "followers": 24400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@youluvdestinyy",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "alessiaspina88",
+    "followers": 23900,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "dariela.morlett",
+    "followers": 23800,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "mothadct",
+    "followers": 23100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@mothadct",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "ny.krishon",
+    "followers": 22900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@ny.krishon",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "sucredecoco",
+    "followers": 20200,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "lifeftliv",
+    "followers": 20000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@lifeftliv",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "janisnnn",
+    "followers": 19600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@janisnnn",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "anaasensiog",
+    "followers": 19400,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "sofiasantanderg",
+    "followers": 19200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@sofiasantanderg",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "salo_butterfly",
+    "followers": 19200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "jade_lewisss",
+    "followers": 19000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@jade_lewisss",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "andreeagarzaaa",
+    "followers": 18900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@andreeagarzaaa",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "johannvlr",
+    "followers": 18000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@johannvlr",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "danick19_",
+    "followers": 17400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@danick19_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "secretlifeofjayme",
+    "followers": 17400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "zxaral",
+    "followers": 17400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@zxaral",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "cubantaurus",
+    "followers": 17000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@cubantaurus",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "katiechaau",
+    "followers": 16600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@katiechaau",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "douceur.girl",
+    "followers": 16300,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "courtney_lg",
+    "followers": 16200,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "notguida",
+    "followers": 16000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@notguida",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "antoninafbn",
+    "followers": 16000,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "sabeenakhatri",
+    "followers": 16000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@sabeenakhatri",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "wiem_louhichi",
+    "followers": 15500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@wiem_louhichi",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "naomibells.dynasty",
+    "followers": 15200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@naomibells.dynasty",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "cawoods70",
+    "followers": 15100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@cawoods70",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "marleneprettygirl",
+    "followers": 15000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@yuliwiwis",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "blairmon4ir",
+    "followers": 14900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@blairmon4ir",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "_sweet.little_pi3",
+    "followers": 14800,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "myskinfriends",
+    "followers": 14700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@myskinfriends",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "margherita_iosa",
+    "followers": 14600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@margherita_iosa",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "ferisoriano",
+    "followers": 14500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@ferisoriano",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "luzzpitaa",
+    "followers": 14300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@luzzpitaa",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "dianadiaz.95",
+    "followers": 14100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@dianadiaz.95",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "mirygp",
+    "followers": 14100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@mirygp",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "sidraadnan321",
+    "followers": 14000,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "orsolinicamilla",
+    "followers": 13900,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "_just_janelle_",
+    "followers": 13800,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@_just_janelle_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "makemoneywithduchess",
+    "followers": 13700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@makemoneywithduchess",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "desibutronn_",
+    "followers": 13700,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "karina.carrizaless",
+    "followers": 13500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@karina.carrizaless",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "katrina.richards5",
+    "followers": 13400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@katrina.richards5",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "bellareneens",
+    "followers": 13200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "pistacchiou.2.0",
+    "followers": 13100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@pistacchiou.2.0",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "rosehomes.bg",
+    "followers": 13000,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "mayalisalily",
+    "followers": 12900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@mayalisalily",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "keithaskinjourney",
+    "followers": 12600,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "itsssjossiee",
+    "followers": 12500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@_josiereviews",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "jxspreetsekhon",
+    "followers": 12500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@jxspreetsekhon",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "luucii.vlg",
+    "followers": 12400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "karenfloresi",
+    "followers": 12300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@karenfloresi",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "itscarlacrespo",
+    "followers": 12300,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "miriiamm22",
+    "followers": 12200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "claudia.pellicciaro",
+    "followers": 12200,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "sindar.mm",
+    "followers": 12100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@sindar.mm",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "elizabethbeauty07",
+    "followers": 12000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@elizabethbeauty07",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "belebae",
+    "followers": 11500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@belebae",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "yarkis02",
+    "followers": 11500,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "niccss.perez",
+    "followers": 11500,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "izasgj",
+    "followers": 11500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@izasgj",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "salmacherry",
+    "followers": 11400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "skindeepmegan",
+    "followers": 11400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@skindeepmegan",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "prestigepls",
+    "followers": 11300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@prestigepls",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "mrsguptasquared",
+    "followers": 11200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@mrsguptasquared",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "melanieriosrs",
+    "followers": 11000,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "charliehofste",
+    "followers": 11000,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "lau.viniegra",
+    "followers": 10900,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "solo.giorgia0",
+    "followers": 10800,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "si.b4l",
+    "followers": 10800,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "jenzibb",
+    "followers": 10700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@jenzibb",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "mua_sarusa",
+    "followers": 10700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@mua_sarusa",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "itsvalentinaduran",
+    "followers": 10600,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "jenny.taing",
+    "followers": 10500,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "allyy2631",
+    "followers": 10400,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "sidslifebelike",
+    "followers": 10300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@sidslifebelike",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "tyzzie_",
+    "followers": 10200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@tyzzie_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "bymary.studio",
+    "followers": 10100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@bymary.studio",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "ercia_dims",
+    "followers": 10100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@ercia_dims",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "mariduque29",
+    "followers": 10000,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "marycelavaca",
+    "followers": 10000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@marycelavaca",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "richika.sojitra",
+    "followers": 10000,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "elyyloves",
+    "followers": 9900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@elyyloves",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "facestoriesbysimran",
+    "followers": 9900,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "jamyelisabeth",
+    "followers": 9900,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "sam.rachana",
+    "followers": 9800,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lizmiawgo",
+    "followers": 9700,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "vicspinno",
+    "followers": 9600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@vicspinno",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "trishya51",
+    "followers": 9600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@trishya51",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "hey.itsolga",
+    "followers": 9600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@hey.itsolga",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "anahicharlesugc",
+    "followers": 9500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@anahicharlesugc",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "raycermrc",
+    "followers": 9500,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "tara.nz",
+    "followers": 9400,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "sais.sprofile",
+    "followers": 9300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@sais787",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "diana.marynyak02",
+    "followers": 8900,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "jerni.mom.ugc",
+    "followers": 8800,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@jerni.mom.ugc",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ilianacoronadoespinoza",
+    "followers": 8800,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@ilianacoronadoespinoza",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "glowwithmag",
+    "followers": 8600,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "gentaavdiji",
+    "followers": 8500,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "leean.na",
+    "followers": 8400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@leean.na",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lalutabeauty",
+    "followers": 8400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ewelina_solak",
+    "followers": 8200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "isaanyaa",
+    "followers": 8000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@isaanyaa",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "rossana_perillo",
+    "followers": 8000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@rossana_perillo",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "jess.e29",
+    "followers": 7900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@jess.e29",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "aisha_bhattarai_",
+    "followers": 7900,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "eshikathapa11",
+    "followers": 7600,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "sienna_pearl1",
+    "followers": 7500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@sienna_pearl1",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "bina_benhumea",
+    "followers": 7500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@bina_benhumea",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "maanesakandel1",
+    "followers": 7500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@maanesakandel1",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "sandydelagarza_",
+    "followers": 7400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@sandydelagarza_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "xami1707x",
+    "followers": 7400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@xami1707x",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "dominika.dzija",
+    "followers": 7400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@dominika.dzija",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "poppyleanne",
+    "followers": 7400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "nikolsergio",
+    "followers": 7300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@nikolsergio",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "abigloow",
+    "followers": 7200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@abigloow",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "klaudiaulkowska",
+    "followers": 7200,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "filmedbyazalea",
+    "followers": 7100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@filmedbyazalea",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "karelybarraganr",
+    "followers": 7100,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lifewithtasha.m",
+    "followers": 7000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@lifewithtasha.m",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "stressfreewithjamie",
+    "followers": 6900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@stressfreewithjamie",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "get.ready.with.ariann",
+    "followers": 6900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@get.ready.with.ariann",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "bukowczanka",
+    "followers": 6900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@bukowczanka",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "adinaa.aa",
+    "followers": 6900,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "yatahiraarenas",
+    "followers": 6800,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@yatahiraarenas",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "bibiyordanova",
+    "followers": 6800,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "viviendoenitaliaa",
+    "followers": 6800,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "sysysansfiltre",
+    "followers": 6700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@sysysansfiltre",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "darkskinsoma",
+    "followers": 6700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@darkskinsoma",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ariannazenna1",
+    "followers": 6700,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "iamtomasin",
+    "followers": 6700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@iamtomasin",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "elizbeauty8",
+    "followers": 6600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@elizcurvy",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lixaaa222",
+    "followers": 6600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@lixaaa222",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "1madziula",
+    "followers": 6600,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ashmeeta7",
+    "followers": 6500,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "die.dounya",
+    "followers": 6400,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "annaxing94",
+    "followers": 6300,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "deadcupidbby",
+    "followers": 6300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@deadcupidbby",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "isa.isa.ugc",
+    "followers": 6300,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "mitchellmateketa",
+    "followers": 6200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "aryyyteeze",
+    "followers": 6100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@itsary777",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "foreverjenbuny",
+    "followers": 6100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@foreverjenbuny",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "tigeroll97",
+    "followers": 6100,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "by.micaaela",
+    "followers": 6100,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "skincare.lover_101",
+    "followers": 6100,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "yolychang",
+    "followers": 5900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@yolychang",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "alessiacampesan",
+    "followers": 5900,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "snigdhabhadra1",
+    "followers": 5900,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "_meli.beauty_",
+    "followers": 5800,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@_meli.beauty_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "giorgy2709",
+    "followers": 5800,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "l4mebe4n",
+    "followers": 5600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@l4mebe4n",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "bynatkaaa",
+    "followers": 5600,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "cleidyramirez818",
+    "followers": 5500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@cleidyramirez818",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "znbofficiall",
+    "followers": 5500,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "nwamakamadu",
+    "followers": 5400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@nwamakamadu",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "totallyarii28",
+    "followers": 5400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@totallyarii28",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "shanel.mn",
+    "followers": 5400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@shanel.mn",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "glow_mami",
+    "followers": 5400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "luz.ugcglow",
+    "followers": 5400,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "miso.ugc",
+    "followers": 5300,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "mayaklimek",
+    "followers": 5300,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "inuyashiky",
+    "followers": 5200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@inuyashiky",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "clauooh247",
+    "followers": 5200,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "mayoudusud",
+    "followers": 5200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "olileksy",
+    "followers": 5200,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "fabio_skincare",
+    "followers": 5200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@fabio_skincare",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "tessmmontoya",
+    "followers": 5100,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "roxy_90g",
+    "followers": 5100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@roxy_90g",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "loviu.am",
+    "followers": 5100,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "beccas99",
+    "followers": 5100,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "sacioraaa",
+    "followers": 5100,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "infohomehaven_",
+    "followers": 5000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@infohomehaven",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "isophibr",
+    "followers": 5000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@isophibr",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "vanelytaglelopz",
+    "followers": 4900,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "_alexia.cl",
+    "followers": 4900,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "heyitshasini",
+    "followers": 4900,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lifeofpheez",
+    "followers": 4900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@lifeofpheez",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "glowskin.viki",
+    "followers": 4900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@glowskin.viki",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "mrs.lidiia",
+    "followers": 4900,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "miiamelias",
+    "followers": 4700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@miiamelias",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "sara.mafia",
+    "followers": 4700,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "anu.phuyal0",
+    "followers": 4700,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "maseehan",
+    "followers": 4600,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "dian40ed",
+    "followers": 4600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@dian40ed",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "trannchristinee",
+    "followers": 4600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@trannchristinee",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lizzyrlp",
+    "followers": 4600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@lizzyrlp",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "simrang_42",
+    "followers": 4600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@simrang_42",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "deocean_ugc",
+    "followers": 4600,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "juliet_guliet",
+    "followers": 4600,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "_virginia_mae_",
+    "followers": 4500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@_virginia_mae_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "monse_mkp",
+    "followers": 4500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@monse_mkp",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "amelunav",
+    "followers": 4500,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "slodkakorcia2",
+    "followers": 4500,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "vehgomes_",
+    "followers": 4400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@vehgomes8",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "maram.habib68",
+    "followers": 4400,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "itstellara",
+    "followers": 4400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ewaopolska85",
+    "followers": 4400,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "werkazbyrowska",
+    "followers": 4400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ishitapremnath.ugc",
+    "followers": 4400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "justchloe.xo",
+    "followers": 4300,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "alemuaa__",
+    "followers": 4300,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "sggm07",
+    "followers": 4200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@sggm07",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "giuliapallina00",
+    "followers": 4200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@giuliapallina00",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "mireacastellinimakeup",
+    "followers": 4100,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "comfort_in_skin",
+    "followers": 4000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@comfort_in_skin",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "rebeca.leyvas",
+    "followers": 4000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@rebeca.leyvas",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "jncs__",
+    "followers": 4000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@jncs817",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "nathalird07",
+    "followers": 4000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@nathalird07",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "pamrodrix",
+    "followers": 4000,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "asymetryczna",
+    "followers": 4000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@asymetryczna",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "valentinacangero",
+    "followers": 3900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@valentinacangero",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "trise_lovely",
+    "followers": 3800,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@trise_lovely",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "esmehealthcoach",
+    "followers": 3600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@esmehealthcoach",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "itsmeclo02",
+    "followers": 3600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@itsmeclo02",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "skin_lover50",
+    "followers": 3600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@skin_lover50",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "karolinapaz_artist",
+    "followers": 3600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@karolinapaz_artist",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "amelyvintage",
+    "followers": 3600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@amelyvintage",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ka_ruu_naaa",
+    "followers": 3600,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "nataelololo",
+    "followers": 3600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@nataelololo",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "karenvpacheco_",
+    "followers": 3500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@karenvpacheco_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "liviabeje",
+    "followers": 3500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@liviabeje",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "alexisbizemakeup",
+    "followers": 3500,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "gurlytales",
+    "followers": 3500,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "vero.grr",
+    "followers": 3500,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "beccarsimag",
+    "followers": 3500,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "naciav_",
+    "followers": 3500,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "yourgirlayeh",
+    "followers": 3500,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "cherryliqueurss",
+    "followers": 3500,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "beautybynuma15",
+    "followers": 3500,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "daismichelleh",
+    "followers": 3500,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lidiamonroe",
+    "followers": 3500,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ola.celuch",
+    "followers": 3500,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "jaquimeraz15",
+    "followers": 3400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@jaquimeraz15",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "paoriosgo",
+    "followers": 3400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@paoriosgo",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "josselynva",
+    "followers": 3400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@josselynva",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ivetterl87",
+    "followers": 3400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@ivetterl87",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "thedianaaura",
+    "followers": 3400,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "patka._102",
+    "followers": 3400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "elisa.degiacomo",
+    "followers": 3400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "osvoyacontar",
+    "followers": 3400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "dikshyakafle815",
+    "followers": 3300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@dikshyakafle815",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "rumikayy",
+    "followers": 3300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@rumikayy",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "auroraagregori",
+    "followers": 3300,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "amyalexandraaaaa",
+    "followers": 3300,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "faeriby",
+    "followers": 3200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@faeriby",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "biduski",
+    "followers": 3200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@biduski",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "elblogdelabeauty",
+    "followers": 3200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@elblogdelabeauty",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "__its.chloee",
+    "followers": 3200,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "anaivistyle",
+    "followers": 3200,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "aneromx",
+    "followers": 3200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "callmewendy__",
+    "followers": 3200,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "aleja.glowup",
+    "followers": 3200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "kutsimonstr",
+    "followers": 3200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "jjstiktokreviews",
+    "followers": 3100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@jjstiktokreviews",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "yamilet_ramirez21",
+    "followers": 3100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@yamilet_ramirez21",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "guadalupe22011",
+    "followers": 3100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@guadalupe22011",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "hitasha.sachdeva",
+    "followers": 3000,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "yadiraazuaje10",
+    "followers": 3000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@soyyadira97",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "hola.mariela",
+    "followers": 3000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@hola.marielaxo",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "mayra.santa.cosme",
+    "followers": 3000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@mayra.santa.cosme",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "kylee.rinker",
+    "followers": 3000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@kylee.rinker",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "isabelolvera135",
+    "followers": 3000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@isabelolvera135",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "zshakiiraa",
+    "followers": 3000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@zshakiiraa",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "intermanka",
+    "followers": 3000,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "sammyespiga_",
+    "followers": 3000,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "donnadegierx",
+    "followers": 3000,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "nicoletta150",
+    "followers": 3000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@nicoletta150",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "schwartz_content",
+    "followers": 3000,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "aasthaxetri1",
+    "followers": 3000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@aasthaxetri1",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "heidihoothis",
+    "followers": 3000,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "mesha.98",
+    "followers": 3000,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "martinaangeii",
+    "followers": 3000,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "xxiblanca",
+    "followers": 2900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@xxiblanca",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "janeconsuegra8",
+    "followers": 2900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@janeconsuegra8",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "joss07215",
+    "followers": 2900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@joss07215",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "fede_beauty1",
+    "followers": 2900,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "irmi90",
+    "followers": 2900,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "sztukaogarniania",
+    "followers": 2900,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "olivianestorx",
+    "followers": 2900,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "rofiaa.b",
+    "followers": 2900,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "tainagringa",
+    "followers": 2800,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "enrichd.beauty",
+    "followers": 2800,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "aurora_bizzarro",
+    "followers": 2800,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "2puppiessx",
+    "followers": 2700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@2puppiessx",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "luxrview",
+    "followers": 2700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@luxrview",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "96mariat",
+    "followers": 2700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@96mariat",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "glowyoungnyc",
+    "followers": 2700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@glowyoungnyc",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "intensearte",
+    "followers": 2700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@intensearte_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "cris_carballo93",
+    "followers": 2700,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "kbeautymarta",
+    "followers": 2700,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "janusowa_",
+    "followers": 2700,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "b.loves.life.styl",
+    "followers": 2700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@b.loves.life.styl",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "elianyabstengo",
+    "followers": 2600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@elianyabstengo",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "mangos.l",
+    "followers": 2600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@mangos.l",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "cass6s_ml",
+    "followers": 2600,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "gloryaa__3",
+    "followers": 2600,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "adi_thatblondie",
+    "followers": 2600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@adi_thatblondie",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "kylaleone",
+    "followers": 2600,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "khadia.ugc",
+    "followers": 2600,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "skincare.455",
+    "followers": 2600,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "debbieelifestyle",
+    "followers": 2600,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "keei_diaz",
+    "followers": 2500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@keei_diaz",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "susitaaron",
+    "followers": 2500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@susitaaron",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "betts.r",
+    "followers": 2500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@betts.r",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "_luz._.dominguez_",
+    "followers": 2500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@_luz._.dominguez_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "heykathee",
+    "followers": 2500,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "_jessicavivacqua_",
+    "followers": 2500,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "rosibubble0",
+    "followers": 2500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@rosibubble0",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "eraofalena",
+    "followers": 2500,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "glow.with.dora.beauty7",
+    "followers": 2400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@glow.with.dora.beauty7",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "anne_shrestha21",
+    "followers": 2400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@anne_shrestha21",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "kari_mttts",
+    "followers": 2400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@kari_mttts",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lucianyreyes99",
+    "followers": 2400,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "rosie.luv_ugc",
+    "followers": 2400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@rosie.luv_ugc",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "heeartyouu",
+    "followers": 2400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@heeartyouu",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "mildredbcs",
+    "followers": 2400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@mildredbcs",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "_li.luisa_",
+    "followers": 2400,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "karenugcstudio",
+    "followers": 2400,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "dailyvivx",
+    "followers": 2400,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "purpleworld3513",
+    "followers": 2400,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "chronicglam",
+    "followers": 2400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "the.midlife.glow",
+    "followers": 2400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@the.midlife.glow",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "jesigayol",
+    "followers": 2400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lincortes",
+    "followers": 2300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@lincortes",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "heyitsmont",
+    "followers": 2300,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "manis.lidia",
+    "followers": 2300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@manis.lidia",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "daily.korea.finds",
+    "followers": 2300,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "aga.creates",
+    "followers": 2300,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "iratxecanobeauty",
+    "followers": 2300,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "vanessaaabellonii",
+    "followers": 2300,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "hejvaleri",
+    "followers": 2300,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "simran_p4",
+    "followers": 2200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "diztyblue",
+    "followers": 2200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "anet_beauty0",
+    "followers": 2200,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "elina.macht",
+    "followers": 2200,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "made.by.nicole.pl",
+    "followers": 2200,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ashleypefok",
+    "followers": 2200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "_rickisantos_",
+    "followers": 2200,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "leeenagor",
+    "followers": 2200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@leeenagor",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "danniijurgele",
+    "followers": 2200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "recipeforbetterself",
+    "followers": 2200,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "binteeyyyy",
+    "followers": 2200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@binteeyyyy",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ugcbysam0",
+    "followers": 2200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@ugcbysam0",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "sarah_sagana",
+    "followers": 2200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "rashana1998",
+    "followers": 2200,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "vibeszwmai",
+    "followers": 2100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@vibeszwmai",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "goodoneden",
+    "followers": 2100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@goodoneden",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "__kelzz",
+    "followers": 2100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@__kelzz",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "wls_lena",
+    "followers": 2100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@wls_lena",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "itsgirliana",
+    "followers": 2100,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "kinga.skincare",
+    "followers": 2100,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "mymhood",
+    "followers": 2100,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "olu__olu",
+    "followers": 2100,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": ".carla.am",
+    "followers": 2100,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "elisaalauda",
+    "followers": 2100,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "aracelykinson",
+    "followers": 2100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@aracelykinson",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "333lavinia",
+    "followers": 2100,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "garalejandra",
+    "followers": 2100,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ewelina_beauty",
+    "followers": 2100,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "whxisoumnia",
+    "followers": 2100,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "kamila_zyrek",
+    "followers": 2100,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "sofiiaskincare",
+    "followers": 2000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@sofiiaskincare",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ela.dolsi",
+    "followers": 2000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@ela.dolsi",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "tessamascott",
+    "followers": 2000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@tessamascott",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "cinnamonlevani",
+    "followers": 2000,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "grace6t1",
+    "followers": 1900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@grace6t1",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "403beaute",
+    "followers": 1900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@403beaute",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "wellnesswithprime",
+    "followers": 1900,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "bwithaz",
+    "followers": 1900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@bwithaz",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "gabywn94",
+    "followers": 1900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@gabywn94",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "scarletmtapia",
+    "followers": 1900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@scarletmtapia",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "detrasdelglow",
+    "followers": 1900,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "_byolusia_",
+    "followers": 1900,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "inspirationinsimplicity",
+    "followers": 1900,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "glowwithme8146",
+    "followers": 1900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@glowwithme8146",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "alejandra_cxm",
+    "followers": 1900,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "__loshadka___",
+    "followers": 1900,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "laura.mtfrt",
+    "followers": 1900,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "alexiavivoo",
+    "followers": 1900,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "kayladdacosta",
+    "followers": 1900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@kayladdacosta",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "fedespositomua",
+    "followers": 1900,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "glamwithericaa",
+    "followers": 1800,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@glamwithericaa",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "dianitahdz95",
+    "followers": 1800,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@dianitahdz95",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "kelzzbeauty",
+    "followers": 1800,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@kelzzbeauty",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "marisolamezcuasol",
+    "followers": 1800,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@marisolamezcuasol",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "karlavilledar",
+    "followers": 1800,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@karlavilledar",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "valeriacotavaldez",
+    "followers": 1800,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@valeriacotavaldez",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "itssilentlara",
+    "followers": 1800,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@itssilentlara",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "nikyzz88",
+    "followers": 1800,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "boucle.dor140",
+    "followers": 1800,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "littlewhitebu",
+    "followers": 1800,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "marcioooch",
+    "followers": 1800,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "dana_nails_tester",
+    "followers": 1800,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "itzelleines",
+    "followers": 1700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@itzelleines",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "yulpmtz",
+    "followers": 1700,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "freshglowskin",
+    "followers": 1700,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "mimitobiaaa",
+    "followers": 1700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@mimitobiaaa",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "cristinamoraa_",
+    "followers": 1700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@cristinamoraa_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "elenadecelis97",
+    "followers": 1700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@elenadecelis97",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "perlawase",
+    "followers": 1700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@perlawase",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "gloriamakeupart",
+    "followers": 1700,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@gloriamakeupart",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lismontoya84",
+    "followers": 1700,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "martuha95",
+    "followers": 1700,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "yaivarmar",
+    "followers": 1700,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "beauty.buzz8",
+    "followers": 1700,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ichrakkhachnaoui",
+    "followers": 1700,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "skeisham",
+    "followers": 1700,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "yulia.yanchynska",
+    "followers": 1700,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "simran_nijhon_",
+    "followers": 1600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@simran_nijhon_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "jjoonie_7",
+    "followers": 1600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@jjoonie_7",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "thesimplejam",
+    "followers": 1600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@thesimplejam",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "sn.lifeart",
+    "followers": 1600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@sn.lifeart",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "astridnor12",
+    "followers": 1600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@astridnor12",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "aiisnpy",
+    "followers": 1600,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "okiem.fizyka",
+    "followers": 1600,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "corneliazz",
+    "followers": 1600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@corneliazz",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "zee.log",
+    "followers": 1600,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "pachnideko",
+    "followers": 1600,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "glow.andra",
+    "followers": 1600,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "katarzyna.ciecka.roman",
+    "followers": 1600,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "aniiik.s",
+    "followers": 1600,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@aniiik.s",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "gabuumoca",
+    "followers": 1500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@gabuumoca",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "charisse_daily",
+    "followers": 1500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@charisse_daily",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "mikalinarylance",
+    "followers": 1500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@mikalinarylance",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ashmi.diaries",
+    "followers": 1500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@ashmi.diaries",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "elvi_content",
+    "followers": 1500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@elvi_content",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "elliee.saa",
+    "followers": 1500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@elliee.saa",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "nanayegift",
+    "followers": 1500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@nanayegift",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "mariaammolinaa",
+    "followers": 1500,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "iav.89",
+    "followers": 1500,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lina_testet",
+    "followers": 1500,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "kaklex_1",
+    "followers": 1500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@kaklex_1",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "valeryamakeup",
+    "followers": 1500,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "kosmetykipameli",
+    "followers": 1500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@kosmetykipameli",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "najdukm",
+    "followers": 1500,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "angelbycupid",
+    "followers": 1500,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "yayae__01",
+    "followers": 1500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@yayae__01",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lili_ittw",
+    "followers": 1500,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "marti.beautymua",
+    "followers": 1500,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "irina.ugc.ca",
+    "followers": 1500,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "anina_koturbash_",
+    "followers": 1400,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ifedolaaa",
+    "followers": 1400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@ifedolaaa",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "constanza.fr1",
+    "followers": 1400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@constanza.fr1",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "taniag.ugc",
+    "followers": 1400,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "skarlethsandoval08",
+    "followers": 1400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lia00372",
+    "followers": 1400,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "katarzynabeauty435",
+    "followers": 1400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "hillaryskincare",
+    "followers": 1400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@hillaryskincare",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "doriloveskincare",
+    "followers": 1400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@doriloveskincare",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "clra.schrvl",
+    "followers": 1400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "julita.zalewska",
+    "followers": 1400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ameliajz",
+    "followers": 1400,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "raffyjaninb",
+    "followers": 1400,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "laurafinoia",
+    "followers": 1400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "claiiirels",
+    "followers": 1400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@claiiirels",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "jellyapplee",
+    "followers": 1400,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "whatcarlyeats_",
+    "followers": 1400,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "nila.reviews",
+    "followers": 1400,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "dariazatonska",
+    "followers": 1400,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@dariazatonska",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "simplyjojo10",
+    "followers": 1300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@simplyjojo10",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "neshathaya",
+    "followers": 1300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@neshathaya",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "moonlitlizzie",
+    "followers": 1300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@moonlitlizzie",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "victoriarashad",
+    "followers": 1300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@victoriarashad",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "riesdiaries07",
+    "followers": 1300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@riesdiaries07",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "rachel_berg2",
+    "followers": 1300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@rachel_berg2",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "karenvallarta",
+    "followers": 1300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@karenvallarta",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "norabeltran4",
+    "followers": 1300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@norabeltran4",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "cbs_greyskin",
+    "followers": 1300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@cbs_greyskin",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "elenasoriag",
+    "followers": 1300,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lubovkeler",
+    "followers": 1300,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "dewyface.co",
+    "followers": 1300,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "klaudiamatczuk",
+    "followers": 1300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@klaudiamatczuk",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "multiverse_of_beauty_",
+    "followers": 1300,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "muamarti_",
+    "followers": 1300,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "viktoriia_ugc_canada",
+    "followers": 1300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@viktoriia_ugc_canada",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "romaszkoizabela",
+    "followers": 1300,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "rossvna",
+    "followers": 1300,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "m_balanda",
+    "followers": 1300,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "anyai.ra",
+    "followers": 1300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@anyai.ra",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "beautyfinds.lm",
+    "followers": 1300,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@beautyfinds.lm",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lala.matters",
+    "followers": 1200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@lala.matters",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "breeze_daily",
+    "followers": 1200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@breeze_daily",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "beautymixuniverse",
+    "followers": 1200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@beautymixuniverse",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "neenyy_",
+    "followers": 1200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@neenyy_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "itsvioletag",
+    "followers": 1200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@itsvioletag",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lizzy.glez7",
+    "followers": 1200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@lizzy.glez7",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "its.julesr",
+    "followers": 1200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@its.julesr",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "aceroarianaa",
+    "followers": 1200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@aceroarianaa",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "zoemy_hidalgo",
+    "followers": 1200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@zoemy_hidalgo",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "shopwithabby.edit",
+    "followers": 1200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@shopwithabby.edit",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ea_medrano",
+    "followers": 1200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lilrenka",
+    "followers": 1200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "abisgirly",
+    "followers": 1200,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ugcbyrebe",
+    "followers": 1200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "feraragonp",
+    "followers": 1200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "glowwithshobha",
+    "followers": 1200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@glowwithshobha",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "laivieir",
+    "followers": 1200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@laivieir",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "wixosane_",
+    "followers": 1200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "skin1.0.1",
+    "followers": 1200,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "atlz.beauty",
+    "followers": 1200,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ppaulinapawlowska",
+    "followers": 1200,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "domibee.daily",
+    "followers": 1200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@domibee.daily",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "kml_ptk",
+    "followers": 1200,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "Jess.Loves",
+    "followers": 1200,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "kattie_beautyland",
+    "followers": 1200,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "amibeh_shanuddin",
+    "followers": 1200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@amibeh_shanuddin",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "peachymon",
+    "followers": 1100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@peachymon",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "i_shubh_virk",
+    "followers": 1100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@i_shubh_virk",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "yan_gee_",
+    "followers": 1100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@yan_gee_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "naiamnz",
+    "followers": 1100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@naiamnz",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "danigonzalezugc",
+    "followers": 1100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@danigonzalezugc",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "itsvannher",
+    "followers": 1100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@itsvannher",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "0moonlightbae",
+    "followers": 1100,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "meruthgm",
+    "followers": 1100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@meruthgm",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lifeluxury29",
+    "followers": 1100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@lifeluxury29",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "j.imbierska",
+    "followers": 1100,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "maneesa78",
+    "followers": 1100,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "mary.mary_mm",
+    "followers": 1100,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "seabeach1100",
+    "followers": 1100,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "pauulaa_21",
+    "followers": 1100,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "paulin_eczka",
+    "followers": 1100,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "isabelcvillasmil",
+    "followers": 1100,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "marialamakeup",
+    "followers": 1100,
+    "profiles": [],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "mchllww._",
+    "followers": 1100,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "notgonn4lia",
+    "followers": 1100,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "melinagyawalii",
+    "followers": 1100,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "gtzmich",
+    "followers": 1000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@gtzmich",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "404.girl4",
+    "followers": 1000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@404.girl4",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "glossyjessyuh",
+    "followers": 1000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@glossyjessyuh",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "nydjenn",
+    "followers": 1000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@nydjenn",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "강미경"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "glow.with.karo",
+    "followers": 1000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@glow.with.karo",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "isvanessa_pao",
+    "followers": 1000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@isvanessa_pao",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "odalisrivass",
+    "followers": 1000,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "lar4_http",
+    "followers": 1000,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "skincarewithpharita",
+    "followers": 1000,
+    "profiles": [],
+    "owners": [
+      "신유"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "_madalina.mocanu_",
+    "followers": 1000,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "danydd._.d",
+    "followers": 85,
+    "profiles": [],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "ferarmass",
+    "followers": 45,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@ferarmass",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "rawan.asad04",
+    "followers": "",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@rawan.asad04",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "유연식"
+    ],
+    "level": "미확인"
+  }
+]
