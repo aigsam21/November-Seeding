@@ -1,4 +1,3 @@
-
 const DATA = {
   "owner": [
     ["강미경",168,203],
@@ -39,10 +38,11 @@ const DATA = {
     "tiktokOther": 1
   },
   "level": [
-    ["Nano",458],
-    ["Micro",123],
-    ["Mid",8],
-    ["Macro",0]
+    ["Nano",456],
+    ["Micro",111],
+    ["Mid",20],
+    ["Macro",1],
+    ["미확인",1]
   ],
   "total": [589,752]
 };
